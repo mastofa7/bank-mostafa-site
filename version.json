@@ -1,0 +1,9 @@
+{
+  "version": "0.1.1",
+  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.1.1/MostafaBank.apk",
+  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.1.1/MostafaBank-windows.zip",
+  "android_sha256": "258ccf45db35e84e57359bac7b0e4312d16b7926a785034c023cfaf33913544d",
+  "windows_sha256": "2ae16864d25d3f63e0fbd40f7f33d1fc08880745380803bf9c92d58999dbb292",
+  "notes_ar": "الإصدار 0.1.1: إصلاح تسجيل الدخول، أيقونة التطبيق، والتحديث من داخل التطبيق.",
+  "notes_en": "v0.1.1: sign-in fix, app icon, in-app updates."
+}
