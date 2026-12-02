@@ -1,9 +1,9 @@
 {
-  "version": "0.1.2",
-  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.1.2/MostafaBank.apk",
-  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.1.2/MostafaBank-windows.zip",
-  "android_sha256": "21de004ac2b4522140ac34846bac0b0a48da4fcedd8ac7b4793e57151dcdf2c5",
-  "windows_sha256": "c60052edf6d5a0899e09bbf460a643497a2955998f9a059d16513b85fc47469f",
-  "notes_ar": "الإصدار 0.1.2: رابط الدخول بالبريد يفتح التطبيق، إصلاح تدوير المفتاح، وإصلاحات في الشاشات.",
-  "notes_en": "v0.1.2: email sign-in link opens the app, key rotation fix, layout fixes."
+  "version": "0.2.0",
+  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.2.0/MostafaBank.apk",
+  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.2.0/MostafaBank-windows.zip",
+  "android_sha256": "96c4476d22bf82dffa1ae5ba225f3011e110f951d3728f4f744cd16690380207",
+  "windows_sha256": "926bb5754e170c1334d40dc93deac27457e2bf8355d0b76287189e8d542d0281",
+  "notes_ar": "الإصدار 0.2.0: دخول بحساب جوجل، دخول ويندوز، رمز الدخول بالإيميل، استيراد رسائل البنك القديمة، قراءة الفواتير بالكاميرا والإدخال الصوتي.",
+  "notes_en": "v0.2.0: Google sign-in, Windows sign-in, email login code, old bank SMS import, receipt scanning and voice input."
 }
