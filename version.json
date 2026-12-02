@@ -1,9 +1,9 @@
 {
-  "version": "0.2.0",
-  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.2.0/MostafaBank.apk",
-  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.2.0/MostafaBank-windows.zip",
-  "android_sha256": "96c4476d22bf82dffa1ae5ba225f3011e110f951d3728f4f744cd16690380207",
-  "windows_sha256": "926bb5754e170c1334d40dc93deac27457e2bf8355d0b76287189e8d542d0281",
-  "notes_ar": "الإصدار 0.2.0: دخول بحساب جوجل، دخول ويندوز، رمز الدخول بالإيميل، استيراد رسائل البنك القديمة، قراءة الفواتير بالكاميرا والإدخال الصوتي.",
-  "notes_en": "v0.2.0: Google sign-in, Windows sign-in, email login code, old bank SMS import, receipt scanning and voice input."
+  "version": "0.3.0",
+  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.3.0/MostafaBank.apk",
+  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.3.0/MostafaBank-windows.zip",
+  "android_sha256": "fbf24126c80a6e504b75ef5d83abf681c85320f0b5ee8f5a6b8526f2ce8d24b1",
+  "windows_sha256": "efd745f3d588900c99e3d540e2ea31bf044add72a055854ad6f146959f52c07b",
+  "notes_ar": "الإصدار 0.3.0: المجمّد (تجميد جزء من المال خارج المتاح وكل الأرصدة مع شاشة إجماليات حسب العملة والذهب وفكّ بتأكيد)، وقائمة الأمنيات بأولويات مع حسبة «وصلتني فلوس».",
+  "notes_en": "v0.3.0: Frozen savings (hidden from available and all balances, totals by currency and gold, unfreeze with confirmation) and a wish list with priorities and a \"money arrived\" helper."
 }
