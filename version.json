@@ -1,9 +1,9 @@
 {
-  "version": "0.3.0",
-  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.3.0/MostafaBank.apk",
-  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.3.0/MostafaBank-windows.zip",
-  "android_sha256": "fbf24126c80a6e504b75ef5d83abf681c85320f0b5ee8f5a6b8526f2ce8d24b1",
-  "windows_sha256": "efd745f3d588900c99e3d540e2ea31bf044add72a055854ad6f146959f52c07b",
-  "notes_ar": "الإصدار 0.3.0: المجمّد (تجميد جزء من المال خارج المتاح وكل الأرصدة مع شاشة إجماليات حسب العملة والذهب وفكّ بتأكيد)، وقائمة الأمنيات بأولويات مع حسبة «وصلتني فلوس».",
-  "notes_en": "v0.3.0: Frozen savings (hidden from available and all balances, totals by currency and gold, unfreeze with confirmation) and a wish list with priorities and a \"money arrived\" helper."
+  "version": "0.4.0",
+  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.4.0/MostafaBank.apk",
+  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.4.0/MostafaBank-windows.zip",
+  "android_sha256": "8c7b03f2efe989a127f0a8bf43830a4cef0bcee28306e36f3eb3747a3027f7ca",
+  "windows_sha256": "f26e45ba4106a342fc17fbc29fbadccd9ec47307fdfac2c3becc36ec80e298c1",
+  "notes_ar": "الإصدار 0.4.0: معالج إعداد أول مرة (فلوسك الحالية بما فيها المجمّد، إنستاباي وتطبيقات البنوك، المحافظ، الكريبتو، الديون). كل خطوة تقدر تتخطاها وتعدّلها بعدين من الإعدادات، وتحذير ضياع مفتاح المرور باقٍ.",
+  "notes_en": "v0.4.0: First-run setup wizard (current money incl. frozen, InstaPay and bank apps, e-wallets, crypto, debts). Every step is skippable and editable later from Settings; the passphrase-loss warning stays."
 }
