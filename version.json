@@ -1,9 +1,9 @@
 {
-  "version": "0.5.3",
-  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.3/MostafaBank.apk",
-  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.3/MostafaBank-windows.zip",
-  "android_sha256": "37ea22d4cb48643b48b44e80b0051b19942de4a7e8657e2eda41110bee9252c2",
-  "windows_sha256": "344ceb530a4d4e9a002807ed4bbf08ae81584a914851c223069d7f8728333fd4",
-  "notes_ar": "الإصدار 0.5.3 — إصلاحات عاجلة: التقاط رسائل البنوك صار أشمل — رسائل الخصم من الفيزا بدون ذكر العملة، والرسائل بالأرقام العربية (٢٥٠)، وأول فتح يسأل إذن الرسائل مرة واحدة وبعد السماح يستورد آخر 90 يومًا تلقائيًا لالتقاط ما فات. الفتح بالبصمة يعمل فعلًا الآن على الأجهزة التي لا تُظهر البصمة للتطبيقات (شاومي/أوبو/ريلمي وغيرها). تنبيه صريح في الرئيسية لو مجموع النسب أقل أو أكثر من 100%. التحديث لا يمس أي بيانات.",
-  "notes_en": "v0.5.3 - urgent fixes: broader bank-SMS capture - Visa deduction messages without a currency word and messages with Arabic-Indic digits (٢٥٠) are now captured; first launch asks for SMS permission once, and after granting it the app auto-imports the last 90 days to catch what was missed. Fingerprint unlock truly fixed on devices that do not list enrolled biometrics (Xiaomi/Oppo/Realme and others). Home now warns explicitly when allocations total under or over 100%. Updates never touch existing data."
+  "version": "0.5.4",
+  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.4/MostafaBank.apk",
+  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.4/MostafaBank-windows.zip",
+  "android_sha256": "079ca595e53d8a00c2d951e8a5d0ae342e2caefbc322b3d5be566e11c78c54db",
+  "windows_sha256": "02ed45debc92b8661f6aef626fbc0f641e4e8f78a51ef5f9985bc37193d696c7",
+  "notes_ar": "الإصدار 0.5.4 — المستشار الذكي: وضع جديد يدرس بياناتك ويختار أنسب طريقة حساب تلقائيًا ويخبرك باختياره. أوضاع مدمجة تجمع الأوضاع: خمس تركيبات جاهزة (الأحوط، توازن، مرتب الخزنة + الأظرف، خطتك + غطاء التغطية، ووسيط الثلاثة). «تجاهل الكل» في صندوق المراجعة بزر واحد بعد تأكيد بالعدد مع تراجع فوري، وكل بطاقة تعرض تاريخ العملية ومرسل الرسالة ومقتطفها الأصلي. فيديو يشرح كل وضع من الداخل، مدمج في التطبيق ويعمل بلا إنترنت. التحديث لا يمس أي بيانات.",
+  "notes_en": "v0.5.4 - Smart advisor mode picks the best calculation method from your own data and tells you why. Combined modes: five ready-made presets that merge existing methods. Review inbox gets a reject-all button with a count confirmation and instant undo, and each card now shows the transaction date, sender and original snippet. Every method now has a short explainer video built into the app, working offline. Updates never touch existing data."
 }
