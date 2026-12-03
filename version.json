@@ -1,9 +1,9 @@
 {
-  "version": "0.5.0",
-  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.0/MostafaBank.apk",
-  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.0/MostafaBank-windows.zip",
-  "android_sha256": "b750b6b37277f50d73f7d2e0553362fe43b7f0a955d9c984d4f7d9750b827845",
-  "windows_sha256": "2c422592ec5bbcb4af1fc5d191309e237b6a7cef0af6d3c3256462cc779ca8de",
-  "notes_ar": "الإصدار 0.5.0: شاشة «جديد في الإصدار» بعد كل تحديث، إدخال ذكي بالأسئلة (لمن؟ تحويل؟ سداد دين؟ مرتب؟)، أصول مخصصة (فضة/كريبتو/أسهم) وربح الذهب مقابل سعر الشراء، تحويل الأمنية لمصروف اختياري، سعر الدولار تلقائي مع إدخال يدوي، الفقاعة العائمة والتقاط SMS والنسخ على Google Drive. التحديث لا يمس أي بيانات.",
-  "notes_en": "v0.5.0: What's-new screen after each update, smart quick questions on manual add (who? transfer? debt pay? wage?), custom assets (silver/crypto/stocks) and gold profit vs buy rate, wish-to-expense conversion, automatic dollar rate with manual override, overlay bubble, SMS capture and Google Drive backup. Updates never touch existing data."
+  "version": "0.5.1",
+  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.1/MostafaBank.apk",
+  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.1/MostafaBank-windows.zip",
+  "android_sha256": "fa56bda8caf8d9c2e3f9dd9946cfa65c916224afa5c3f8ec197a8d114d4ffc63",
+  "windows_sha256": "51ed500cd8624a854422fbfa0f9041aca4b2c7a21d8ec36d7072320daf5de512",
+  "notes_ar": "الإصدار 0.5.1: الأسعار صارت تلقائية فعلًا — الدولار واليورو والريال يُجلبون تلقائيًا (open.er-api) وسعر الذهب بالعيار، مع تحديث كل ٣٠ دقيقة، وتلميحات حية في الخانات، وتاريخ آخر تحديث، وتنبيه عند انقطاع الاتصال مع الاحتفاظ بآخر أسعار. التثبيت اليدوي يغلب التلقائي، وزر «ارجع للأسعار التلقائية» يمسح التثبيت دون فقد أي بيانات أو أكواد حرة. بطاقة المجمّد تحسب من السوق الحية. التحديث لا يمس أي بيانات.",
+  "notes_en": "v0.5.1: rates are now truly automatic — USD/EUR/SAR auto-fetch (open.er-api) and gold per karat, 30-min refresh, live field hints, last-updated time, offline warning with last-saved rates kept. Manual override still wins; one-tap return to automatic is lossless. Frozen-value card uses live market rates. Updates never touch existing data."
 }
