@@ -1,9 +1,9 @@
 {
-  "version": "0.5.1",
-  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.1/MostafaBank.apk",
-  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.1/MostafaBank-windows.zip",
-  "android_sha256": "fa56bda8caf8d9c2e3f9dd9946cfa65c916224afa5c3f8ec197a8d114d4ffc63",
-  "windows_sha256": "51ed500cd8624a854422fbfa0f9041aca4b2c7a21d8ec36d7072320daf5de512",
-  "notes_ar": "الإصدار 0.5.1: الأسعار صارت تلقائية فعلًا — الدولار واليورو والريال يُجلبون تلقائيًا (open.er-api) وسعر الذهب بالعيار، مع تحديث كل ٣٠ دقيقة، وتلميحات حية في الخانات، وتاريخ آخر تحديث، وتنبيه عند انقطاع الاتصال مع الاحتفاظ بآخر أسعار. التثبيت اليدوي يغلب التلقائي، وزر «ارجع للأسعار التلقائية» يمسح التثبيت دون فقد أي بيانات أو أكواد حرة. بطاقة المجمّد تحسب من السوق الحية. التحديث لا يمس أي بيانات.",
-  "notes_en": "v0.5.1: rates are now truly automatic — USD/EUR/SAR auto-fetch (open.er-api) and gold per karat, 30-min refresh, live field hints, last-updated time, offline warning with last-saved rates kept. Manual override still wins; one-tap return to automatic is lossless. Frozen-value card uses live market rates. Updates never touch existing data."
+  "version": "0.5.2",
+  "android_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.2/MostafaBank.apk",
+  "windows_url": "https://github.com/mastofa7/bank-mostafa-site/releases/download/v0.5.2/MostafaBank-windows.zip",
+  "android_sha256": "04db416684e8f737d545941bfa78439822a94dbc9519d9e25997c9c1d9687290",
+  "windows_sha256": "93b2adca925620eb7e0c26975fbe9d1a17108722d479a70ecfb36bcf394a94d7",
+  "notes_ar": "الإصدار 0.5.2: طريقة حساب المسموح على مزاجك — 10 طرق من الإعدادات مع شرح وفيديو لكل طريقة. صفحة «النسب» الجديدة: نسبك بمجموع 100% بالضبط مع مقدار كل نسبة بالجنيه، وسطر «صافي الثروة بعد خصم النسب» في الرئيسية. شريط يومك في بطاقة «المسموح اليوم»: صرفت كام وباقٍ كام والحد الآمن. وضع الأظرف: بطاقة الأظرف وورقة «وصل دخل — توزع بالقاعدة؟» وبطاقة المستحقات. دخل الدولار بالسعر الفعلي (التلقائي أو تثبيتك اليدوي) في كل البطاقات. إصلاح الفتح بالبصمة، وإصلاح بطاقة شبحية وتناقض أرقام في الرئيسية. التحديث لا يمس أي بيانات.",
+  "notes_en": "v0.5.2: your allowance, your way — 10 budget engines in Settings, each with an explainer and short video. New Allocations page: percentages totaling exactly 100% with each amount in EGP, plus a net-worth-after-allocations line on Home. Daily bar in the allowance tile: spent, left, and the safe limit. Envelopes mode: envelopes card, income-distribution sheet, receivables card. USD income uses effective rates (live auto or your manual override) in every card. Fingerprint unlock fixed, plus Home ghost-tile and number-mismatch fixes. Updates never touch existing data."
 }
