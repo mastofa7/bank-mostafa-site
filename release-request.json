@@ -1,6 +1,6 @@
 {
-  "version": "0.5.5",
+  "version": "0.6.0",
   "source": "https://github.com/mastofa7/bank-mostafa",
-  "notes_ar": "الإصدار 0.5.5 — إصلاح: نافذة البصمة كانت تظهر مرتين أو ثلاثًا عند فتح التطبيق على بعض الأجهزة (شاومي/أوبو/ريلمي وغيرها). صارت تُطلب مرة واحدة عند الفتح، ولو أُلغي الطلب يبقى زر «افتح بالبصمة» في الشاشة والرمز يعمل دائمًا. التحديث لا يمس أي بيانات.",
-  "notes_en": "v0.5.5 - fix: the fingerprint prompt appeared two or three times at app launch on some devices (Xiaomi/Oppo/Realme and others). It now appears once per launch; if it is cancelled, the \"Use biometrics\" button stays available and the PIN always works. Updates never touch existing data."
+  "notes_ar": "الإصدار 0.6.0 — جولات الشرح المشروحة بالصوت: 103 مقطعًا قصيرًا بصوت عربي هادئ يشرح كل شاشة وكل خطوة داخل التطبيق، مدمجة وتعمل دون إنترنت. لا يمس التحديث أي بيانات موجودة.",
+  "notes_en": "v0.6.0 - narrated in-app tours: 103 short clips with a calm Arabic voice explaining each screen and step, bundled and working offline. Updates never touch existing data."
 }
