@@ -1,7 +1,7 @@
 name: publish-release
 
-# Publishes a release on this download site from a public source release.
-# Edit release-request.json (version + source repo) and push it to publish.
+# Publishes a release on this download site from a public source release,
+# then refreshes version.json from the same files. Edit release-request.json and push it to publish.
 on:
   push:
     branches: [main]
@@ -22,8 +22,10 @@ jobs:
       - name: Read release request
         id: req
         run: |
-          echo "version=$(jq -r .version release-request.json)" >> "$GITHUB_OUTPUT"
-          echo "source=$(jq -r .source release-request.json)" >> "$GITHUB_OUTPUT"
+          {
+            echo "version=$(jq -r .version release-request.json)"
+            echo "source=$(jq -r .source release-request.json)"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Download assets from the source release
         env:
@@ -57,15 +59,43 @@ jobs:
         run: |
           set -euo pipefail
           if gh release view "v$V" >/dev/null 2>&1; then
-            echo "release v$V already exists; uploading assets"
             gh release upload "v$V" dist/MostafaBank.apk dist/MostafaBank-windows.zip --clobber
           else
             gh release create "v$V" dist/MostafaBank.apk dist/MostafaBank-windows.zip \
               --title "v$V" --notes-file RELEASE_NOTES.md --latest
           fi
 
+      - name: Refresh version.json
+        env:
+          V: ${{ steps.req.outputs.version }}
+        run: |
+          set -euo pipefail
+          APK_SHA=$(sha256sum dist/MostafaBank.apk | cut -d' ' -f1)
+          ZIP_SHA=$(sha256sum dist/MostafaBank-windows.zip | cut -d' ' -f1)
+          jq --arg v "$V" --arg a "$APK_SHA" --arg z "$ZIP_SHA" '
+            .version = $v
+            | .android_url = "https://github.com/mastofa7/bank-mostafa-site/releases/download/v" + $v + "/MostafaBank.apk"
+            | .windows_url = "https://github.com/mastofa7/bank-mostafa-site/releases/download/v" + $v + "/MostafaBank-windows.zip"
+            | .android_sha256 = $a
+            | .windows_sha256 = $z
+            | .notes_ar = $notesAr
+            | .notes_en = $notesEn
+          ' --arg notesAr "$(jq -r .notes_ar release-request.json)" --arg notesEn "$(jq -r .notes_en release-request.json)" version.json > version.new.json
+          mv version.new.json version.json
+          git config user.name mastofa7
+          git config user.email mw9392000@gmail.com
+          if git diff --quiet -- version.json; then
+            echo "version.json already current"
+          else
+            git add version.json
+            git commit -m "chore(release): v$V — version.json"
+            git push
+          fi
+
       - name: Verify
         env:
           GH_TOKEN: ${{ github.token }}
           V: ${{ steps.req.outputs.version }}
-        run: gh release view "v$V" --json tagName,isLatest,assets -q '.tagName + " latest=" + (.isLatest|tostring), (.assets[] | .name + " " + (.size|tostring))'
+        run: |
+          gh release view "v$V" --json tagName,isLatest,assets -q '.tagName, (.assets[] | .name + " " + (.size|tostring))'
+          jq -c '{version,android_sha256,windows_sha256}' version.json
